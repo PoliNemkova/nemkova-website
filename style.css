@@ -55,4 +55,4 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
 .earlier summary{cursor:pointer;width:max-content;color:var(--blue,#12308a);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
 .earlier[open] summary{margin-bottom:1.5rem}
 h3.gap{margin-top:28px}
-.people{list-style:none;padding:0;margin:8px 0 0}.people li{display:flex;flex-wrap:wrap;gap:0 16px;margin:4px 0}.people span{color:var(--soft)}
+.people{list-style:none;padding:0;margin:8px 0 0}.people li{margin:4px 0}
