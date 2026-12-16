@@ -51,3 +51,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
 @media(max-width:480px){.dated>li{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{header nav,footer,.button{display:none}section{break-inside:auto;padding:18px 0}}
+.earlier{margin-top:1.5rem}
+.earlier summary{cursor:pointer;width:max-content;color:var(--blue,#12308a);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.earlier[open] summary{margin-bottom:1.5rem}
